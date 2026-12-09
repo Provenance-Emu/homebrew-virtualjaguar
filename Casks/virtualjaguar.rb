@@ -1,6 +1,6 @@
 cask "virtualjaguar" do
-  version "3.12.0"
-  sha256 "6bd9c6fa3264d6c60e524026dff4311eac4db996e6585a0a948ba886ef3a19dc"
+  version "3.15.0"
+  sha256 "5a8f8f1ac5bbdcd8c1b035ed5d790cc9ab5b5ad255182eca986c1fae5f770dd6"
 
   url "https://github.com/libretro/virtualjaguar-libretro/releases/download/v#{version}/VirtualJaguar-#{version}-macos-universal.zip"
   name "Virtual Jaguar"
