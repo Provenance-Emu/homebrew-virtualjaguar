@@ -5,7 +5,7 @@ cask "virtualjaguar" do
   url "https://github.com/libretro/virtualjaguar-libretro/releases/download/v#{version}/VirtualJaguar-#{version}-macos-universal.zip"
   name "Virtual Jaguar"
   desc "Atari Jaguar and Jaguar CD emulator"
-  homepage "https://jaguar.provenance-emu.com/"
+  homepage "https://virtualjaguar.org/"
 
   livecheck do
     url :url
